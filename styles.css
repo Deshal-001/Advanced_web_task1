@@ -1,0 +1,128 @@
+#reg-message {
+    margin: 12px 0;
+    font-weight: 600;
+    padding: 12px;
+    border-radius: 6px;
+}
+
+.author-entry {
+    padding: 15px;
+    margin: 10px 0;
+    border-radius: 4px;
+    background-color: #d4f4d4;  
+    border-left: 4px solid #28a745;
+}
+
+.author-buttons {
+    margin: 15px 0;
+}
+
+.author-buttons button {
+    padding: 8px 16px;
+    border: 1px solid #28a745;
+    border-radius: 4px;
+    background-color: #fff;
+    color: #28a745;
+    cursor: pointer;
+    margin-right: 10px;
+}
+
+.author-buttons button:hover {
+    background-color: #28a745;
+    color: white;
+}
+
+/* Remove Last Author button specific hover */
+.author-buttons button:last-child {
+    border-color: #dc3545;
+    color: #dc3545;
+}
+
+.author-buttons button:last-child:hover {
+    background-color: #dc3545;
+    color: white;
+}
+
+input[type="text"],
+input[type="email"],
+textarea {
+    width: 100%;
+    max-width: 600px;
+    padding: 8px;
+    margin: 4px 0;
+    border: 1px solid #28a745;  /* Slightly darker green border */
+    border-radius: 4px;
+}
+
+input[type="file"] {
+    border: 1px solid #28a745;
+    padding: 6px;
+    border-radius: 4px;
+}
+
+/* Validation visual helpers */
+.valid-field {
+    border-color: #28a745 !important;
+    background-color: #e8f5e8;  /* Lighter green bg */
+    box-shadow: 0 0 0 3px rgba(40,167,69,0.15);
+}
+
+.invalid-field {
+    border-color: #dc3545 !important;
+    background-color: #f8d7da;  /* Softer red bg */
+    box-shadow: 0 0 0 3px rgba(220,53,69,0.15);
+}
+
+/* Labels styling */
+label {
+    font-weight: bold;
+    color: #155724;  /* Darker green text */
+}
+
+/* File upload label specific color */
+label[for="paper"] {
+    color: #0f5132;  /* Very dark green */
+}
+
+/* Submission info section styling */
+#submission-info {
+    background-color: #fff3cd;  /* Slightly different yellow */
+    padding: 15px;
+    border: 1px solid #28a745;
+    border-radius: 4px;
+    margin-bottom: 20px;
+}
+
+#submission-info h2 {
+    color: #856404;
+    margin-top: 0;
+}
+
+button[type="submit"] {
+    background-color: #28a745;
+    color: white;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 4px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button[type="reset"] {
+    background-color: #6c757d;
+    color: white;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 4px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-right: 10px;
+}
+
+body {
+    max-width: 900px;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: #f8f9fa;
+    font-family: Arial, sans-serif;
+}
